@@ -16,7 +16,7 @@ except ImportError:
 app = Flask(__name__)
 
 # ================== CONFIGURATION ==================
-API_KEY = "AIzaSyC9sD-73gSYTgFY7Btz-bf4i4-ejgxS0Pc"
+API_KEY = "GEMINI_API_KEY"
 client = None
 
 if GEMINI_AVAILABLE:
